@@ -1,5 +1,33 @@
 Given:
 
+c.add("<");
+c.add("1");
+c.add("2");
+		
+e.add(">");
+e.add("3");
+e.add("4");
+		
+f.add("==");
+f.add("4");
+f.add("10");
+		
+b.add("?::");
+b.add(c);
+b.add("5");
+b.add("6");
+		
+d.add("?::");
+d.add(e);
+d.add("7");
+d.add(f);
+d.add("8");
+d.add("9");
+		
+a.add("+");
+a.add(b);
+a.add(d);
+
 z.add("==");
 z.add("1");
 z.add("2");
@@ -10,17 +38,26 @@ x.add("22");
 y.add("+");
 y.add(x);
 y.add("33");
+y.add("11");
+y.add("11");
 		
 System.out.println("RESULTADO="+func1(z, 0));
 		
 System.out.println("RESULTADO="+func1(x, 0));
 		
 System.out.println("RESULTADO="+func1(y, 0));
+		
+System.out.println("RESULTADO="+func1(a, 0));
 
 Result:
 
+1====== [==, 1, 2]
 RESULTADO=false
 2====== [==, 1, 2]
 RESULTADO=22
 3====== [==, 1, 2]
-RESULTADO=55
+RESULTADO=77
+3====== [<, 1, 2]
+3====== [>, 3, 4]
+3====== [==, 4, 10]
+RESULTADO=14
